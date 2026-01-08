@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Closed</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .closed-page {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        
+        .clock {
+            font-size: 60px;
+            margin: 20px 0;
+        }
+        
+        .closed-message {
+            background-color: #fff3cd;
+            border:1px solid #ffeeba;
+            padding:20px;
+            border-radius: 5px;
+            margin:20px auto ;
+            max-width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar"
+        <a href="/">Home</a>
+        <a href="/services">Our Services</a>
+        <a href="/contact">Contact Us</a>
+</nav>
+    <div class="container closed-page">
+        <h1>We're Currently Closed</h1>
+        <div class="clock" id="clock">--:--:--</div>
+        <div class="closed-message">
+            <h2>Our Working Hours</h2>
+            <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+            <p>Saturday - Sunday: Closed</p>
+            <p>Please visit us during our working hours. Thank you for your understanding!</p>
+        </div>
+    </div>
+    
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
+        }
+        
+        setInterval(updateClock, 1000);
+        updateClock(); // Initial call to display clock immediately
+    </script>
+</body>
+</html>

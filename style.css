@@ -1,0 +1,170 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+/*navigation bar*/
+nav{
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.navbar a:hover {
+    background-color: #555;
+    border-radius: 3px;
+}
+
+/* Main Container */
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+
+/* Headings */
+h1 {
+    color: #333;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #007bff;
+}
+
+h2 {
+    color: #444;
+    margin: 1.5rem 0 1rem 0;
+}
+
+h3 {
+    color: #555;
+     margin: 1rem 0;
+}
+
+/* Content Sections */
+.content {
+    background: white;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: 2rem 0;
+}
+/* Info Box */
+.info-box {
+    background-color: #e7f3ff;
+    border-left: 4px solid #007bff;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-radius: 0 5px 5px 0;
+}
+
+.info-box ul {
+    list-style-position: inside;
+    margin-top: 1rem;
+}
+
+.info-box li {
+    margin: 0.5rem 0;
+}
+
+.info-box a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.info-box a:hover {
+    text-decoration: underline;
+}
+
+/* Services Grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.service {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-top: 3px solid #007bff;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* Contact Info */
+.contact-info, .working-hours {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.working-hours {
+    background-color: #f8f9fa;
+    border-left: 4px solid #28a745;
+}
+
+/* Back Link */
+.back-link {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.back-link a {
+    color: #007bff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border: 1px solid #007bff;
+    border-radius: 3px;
+}
+
+.back-link a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Paragraphs */
+p {
+    margin: 0.5rem 0;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .navbar a {
+        display: block;
+        margin: 5px 0;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+}
+
+
+
